@@ -6,7 +6,7 @@
 <title>Happy New Year 2027 — For Ruhi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Nothing+You+Could+Do&family=Indie+Flower&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0b0b10;
@@ -18,9 +18,9 @@
     --card-border: rgba(255, 255, 255, 0.10);
     --ink: #1a1a2e;
     --paper: #fffaf0;
-    --font-head: 'Nothing You Could Do', cursive;
-    --font-hand: 'Caveat', cursive;
-    --font-ui: 'Poppins', sans-serif;
+    --font-head: 'Space Grotesk', sans-serif;
+    --font-hand: 'DM Sans', sans-serif;
+    --font-ui: 'DM Sans', sans-serif;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -29,10 +29,10 @@
 
   body {
     background: var(--bg);
-    color: #2a2a3a;
+    color: #f4f2f8;
     font-family: var(--font-hand);
-    font-size: 1.2rem;
-    line-height: 1.8;
+    font-size: 1rem;
+    line-height: 1.75;
     min-height: 100vh;
     overflow-x: hidden;
   }
@@ -224,11 +224,11 @@
     position: relative; margin-top: 1rem; box-shadow: 0 12px 40px rgba(0,0,0,0.35);
   }
   .card.alt { margin-left: auto; }
-  .card h3 { font-family: var(--font-head); font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--accent); }
+  .card h3 { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--accent); }
   .card .time { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.2px; color: var(--accent2); margin-bottom: 0.7rem; font-weight: 700; font-family: var(--font-ui); display: block; }
   .card p { color: #fff; font-size: 1rem; }
   .card blockquote {
-    font-family: var(--font-head); font-style: italic; margin-top: 0.8rem; color: #ddd;
+    font-family: var(--font-ui); font-style: italic; margin-top: 0.8rem; color: #ddd;
     border-left: 3px solid var(--accent); padding-left: 1rem; font-size: 1.1rem;
   }
 
@@ -245,7 +245,7 @@
     transition: all 0.75s cubic-bezier(0.4, 0, 0.2, 1);
     transform-origin: bottom center;
     display: flex; align-items: center; justify-content: center;
-    font-family: var(--font-head); color: #fff; font-size: 1.4rem;
+    font-family: var(--font-head); color: #fff; font-size: 1.15rem; font-weight: 700; letter-spacing: .04em;
   }
   .env-front.open { transform: translateY(-120%) scale(0.65); opacity: 0; pointer-events: none; }
   .env-flap {
@@ -362,6 +362,128 @@
     position: fixed; pointer-events: none; z-index: 60; color: var(--accent);
     font-size: 1.5rem; user-select: none;
   }
+
+  /* Premium visual refresh */
+  :root {
+    --bg: #09090f;
+    --accent: #ff4d8d;
+    --accent2: #9b7bff;
+    --accent3: #65e6c4;
+    --glow: rgba(155, 123, 255, .24);
+    --card: rgba(20, 20, 32, .72);
+    --card-border: rgba(255,255,255,.11);
+    --muted: #9291a5;
+  }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background:
+      radial-gradient(ellipse at 50% -15%, rgba(124, 58, 237, .20), transparent 42%),
+      radial-gradient(ellipse at 100% 45%, rgba(255, 77, 141, .08), transparent 34%),
+      #09090f;
+    color: #f4f2f8;
+    letter-spacing: -.012em;
+  }
+  nav { padding: .9rem 6%; background: rgba(9,9,15,.76); border-bottom-color: rgba(255,255,255,.08); }
+  .logo { font-family: 'Space Grotesk', sans-serif; font-size: 1.35rem; font-weight: 700; letter-spacing: -.04em; }
+  .nav-links a { font-weight: 600; transition: color .2s ease; }
+  .menu-btn span { transition: transform .2s ease, opacity .2s ease; }
+  hero { padding-top: 5rem; }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: .6rem;
+    padding: .55rem .9rem; border: 1px solid rgba(255,77,141,.25);
+    border-radius: 999px; background: rgba(255,77,141,.07);
+    font-size: .7rem; letter-spacing: .18em; font-weight: 700;
+  }
+  h1 { text-wrap: balance; text-shadow: 0 10px 60px rgba(155,123,255,.18); }
+  h1 .year {
+    background: linear-gradient(110deg, #ff79aa, #b39aff 65%, #78d9ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    font-style: normal;
+  }
+  .hero-sub { color: #aaa9ba; font-size: clamp(1rem, 2.7vw, 1.2rem); font-style: normal; line-height: 1.8; }
+  .tui { color: #ff8ab5; font-weight: 700; }
+  .btn { border-radius: 14px; padding: .9rem 1.35rem; font-weight: 700; }
+  .btn-primary { box-shadow: 0 10px 35px rgba(255,77,141,.18); }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 42px rgba(255,77,141,.27); }
+  .btn-ghost { background: rgba(255,255,255,.045); }
+  .countdown { padding-top: 2rem; }
+  .countdown h2, .section-head h2, .wishes h2 {
+    font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: -.045em;
+  }
+  .countdown h2 { color: #f3eaff; }
+  .timer { gap: .8rem; }
+  .timer .box {
+    min-width: 105px; padding: 1.1rem .8rem;
+    background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+    border-color: rgba(255,255,255,.1); border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.16);
+  }
+  .timer .num { font-family: 'Space Grotesk', sans-serif; font-size: 2.15rem; font-weight: 700; }
+  .timer .label { color: #9997aa; }
+  .section-head p { color: #9291a5; font-size: .98rem; }
+  .timeline::before { background: linear-gradient(to bottom, transparent, rgba(255,77,141,.65), rgba(155,123,255,.55), transparent); }
+  .dot { background: #ff6c9f; box-shadow: 0 0 22px rgba(255,77,141,.55); }
+  .card, .game-card, .wish-card {
+    background: linear-gradient(145deg, rgba(28,27,43,.82), rgba(15,15,25,.78));
+    border-color: rgba(255,255,255,.09);
+    box-shadow: 0 18px 55px rgba(0,0,0,.24);
+  }
+  .card { border-radius: 20px; }
+  .card h3, .game-card h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+  .card .time { color: #b49aff; }
+  .card p { color: #d8d6e1; line-height: 1.75; }
+  .card blockquote { font-family: 'DM Sans', sans-serif; color: #bcb9ca; font-size: .98rem; }
+  .env-hint { color: #aaa8b8; font-style: normal; }
+  .envelope { filter: drop-shadow(0 22px 45px rgba(255,77,141,.12)); }
+  .env-front { border-radius: 12px; font-family: 'Space Grotesk', sans-serif; }
+  .env-letter {
+    font-family: 'DM Sans', sans-serif; font-size: .95rem; line-height: 1.75;
+    border: 1px solid rgba(255,255,255,.12);
+  }
+  .env-letter p + p { margin-top: .8rem; }
+  .games-grid { gap: 1.2rem; }
+  .game-card { border-radius: 22px; }
+  .game-card p { color: #aaa9ba; line-height: 1.65; }
+  .game-card canvas { border-color: rgba(255,255,255,.12); }
+  .small-btn {
+    border-radius: 12px; padding: .72rem 1.1rem; font-weight: 700;
+    background: rgba(255,255,255,.055);
+  }
+  .small-btn:hover { background: linear-gradient(120deg, var(--accent), var(--accent2)); }
+  .memory-card { border-radius: 12px; }
+  .wish-card { border-radius: 26px; }
+  .wishes p { color: #c1bfcd; font-size: 1rem; line-height: 1.8; }
+  .quote-box {
+    background: rgba(155,123,255,.07); border-style: solid;
+    border-color: rgba(155,123,255,.18); color: #e7e2f5;
+    font-style: normal; line-height: 1.8;
+  }
+  .music {
+    border-radius: 14px; background: rgba(18,18,28,.88);
+    border-color: rgba(255,255,255,.12); box-shadow: 0 10px 35px rgba(0,0,0,.25);
+  }
+  footer { color: #777588; border-top-color: rgba(255,255,255,.08); }
+  .reveal { transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  @media (min-width: 769px) {
+    .nav-links { display: flex; }
+    .menu-btn { display: none; }
+    .item:nth-child(odd) .card { margin-right: auto; }
+    .item:nth-child(even) .card { margin-left: auto; }
+  }
+  @media (max-width: 768px) {
+    nav { padding: .85rem 5%; }
+    .hero-tag { letter-spacing: .13em; }
+    .hero-sub { max-width: 540px; }
+    .timer .box { min-width: calc(50% - .5rem); max-width: 145px; }
+    .timer .num { font-size: 1.9rem; }
+    .card { padding: 1.35rem 1.2rem; }
+    .wish-card { padding: 2.2rem 1.25rem; }
+    .music { bottom: 1rem; right: 1rem; padding: .65rem .9rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+
 </style>
 </head>
 <body>
@@ -438,8 +560,8 @@
       <div class="card alt">
         <h3>27 October</h3>
         <span class="time">From that day forward</span>
-        <p><em>"theika amra tui tui koira kotha koi"</em> — us, talking, being us. Forever.</p>
-        <blockquote>"theika amra tui tui koira kotha koi"</blockquote>
+        <p><em>"amra tui tui koira kotha koi"</em> — us, talking, being us. Forever.</p>
+        <blockquote>"amra tui tui koira kotha koi"</blockquote>
       </div>
     </div>
   </div>
@@ -469,8 +591,8 @@
     <!-- Ping Pong -->
     <div class="game-card reveal">
       <h3>Ping Pong ⚔️</h3>
-      <p>Move your paddle to hit the ball. Beat Ruhi!</p>
-      <canvas id="pongCanvas" width="300" height="400"></canvas>
+      <p>Move your paddle with your finger or mouse. First to 5 wins.</p>
+      <canvas id="pongCanvas" width="300" height="400" aria-label="Ping pong game. Move your pointer or finger over the court to control your paddle."></canvas>
       <div class="score-row">You: <span id="pongYou">0</span> &nbsp;|&nbsp; Ruhi: <span id="pongRuhi">0</span></div>
       <button class="small-btn" onclick="resetPong()">Restart</button>
       <div class="game-result" id="pongMsg"></div>
@@ -498,7 +620,7 @@
     <h2>My Wish for Ruhi in 2027</h2>
     <p>Ruhi, as we step into 2027, I carry every memory of 2026 with me — your voice, your smiles, every "yes," every late-night talk, and every <span class="tui">tui tui</span>.</p>
     <div class="quote-box">
-      May this year bring you all the happiness you deserve, and may we keep writing our story — one <span class="tui">tui tui</span> at a time. You are so special to me.
+      May this year bring you all the happiness your heart can hold. I hope we keep making beautiful memories together and writing a story worth remembering. You mean so much to me.
     </div>
     <p style="margin-top:1rem;font-weight:800;color:var(--accent);font-family:var(--font-head);">I love you, Ruhi. Happy New Year 2027. ❤️</p>
     <button class="btn btn-primary" style="margin-top:1.6rem;" id="surpriseBtn">Click for a surprise ✨</button>
